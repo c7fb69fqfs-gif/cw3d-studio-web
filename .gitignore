@@ -1,0 +1,8 @@
+node_modules/
+package/
+npm.tgz
+*.png
+*.stl
+*.3mf
+*.step
+*.scad
