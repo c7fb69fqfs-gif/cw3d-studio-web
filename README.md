@@ -27,3 +27,13 @@ Tipos box, sphere e cylinder. Operações union, subtract e intersect. Campos x,
 
 Node 24 e npm. Rode npm ci e depois npx esbuild app.js --bundle --minify --outfile=studio.js. Sirva a pasta em localhost. O bundle versionado dispensa build no Pages. Dependências de produção em THIRD-PARTY.txt. O projeto não acessa a biblioteca de projetos, arquivos locais ou integrações CAD externas.
 
+
+## Meshy e inspeção de malhas
+
+Em Modelo, escolha Meshy ou abra [o inspetor](https://c7fb69fqfs-gif.github.io/cw3d-studio-web/meshy.html). Selecione ou arraste um GLB 2.0 autocontido. O navegador lê o arquivo em memória. Voltar ao CAD recupera a cena paramétrica local. A seleção de malha é temporária. As dimensões seguem a convenção glTF de metros convertidos para milímetros, com Y vertical. Confira a escala antes de fabricar. O inspetor aceita Meshopt, sem suporte a Draco. Não converte malhas em operações CAD.
+
+O Codex usa o MCP remoto oficial https://mcp.meshy.ai/mcp via OAuth fora do site. Para novos ambientes, registre com codex mcp add meshy_official --url https://mcp.meshy.ai/mcp e conclua o login. Nunca inclua chaves ou links assinados nos arquivos públicos. Consulte get_balance e get_account antes de gerar, enviar referências ou baixar. A geração requer créditos e a exportação depende da conta. Para modelos autorizados, use download_model em GLB e salve a cópia na área de trabalho. Abra o arquivo no inspetor por seleção de arquivo do navegador.
+
+A ferramenta WebMCP cw3d_meshy opera sobre a malha aberta. Use {} para consultar dimensões e contagens ou {"vista":"Perspectiva","acabamento":"Argila"} para conferir os volumes. Vistas Frente, Perfil, Topo e Perspectiva. Acabamentos Original, Argila e Malha. Os mesmos controles estão disponíveis sem WebMCP.
+
+Para recompilar o inspetor após npm ci, execute npx esbuild meshy.js --bundle --minify --outfile=meshy.bundle.js.

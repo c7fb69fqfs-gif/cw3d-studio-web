@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>CW3D Studio Web</title><link rel=stylesheet href=style.css>
 <header><b>◈ &nbsp;CW3D <span>Studio Web</span></b><i></i><button id=undo title=Desfazer>↶</button><button id=redo title=Refazer>↷</button><button id=bot>⌘ Codex</button><button class=blue id=out>Exportar ↓</button></header>
 <main><section id=view><div id=bar><button id=iso>Isométrica</button><button id=topo>Topo</button><button id=front>Frente</button><button id=wire>Malha</button></div><output id=stats></output></section>
-<aside><div class=row><strong>Modelo</strong><i></i><button id=reset>Novo</button><button id=demo>Exemplo</button></div>
+<aside><div class=row><strong>Modelo</strong><i></i><button onclick="location.href='meshy.html'">Meshy</button><button id=reset>Novo</button><button id=demo>Exemplo</button></div>
 <div id=list></div><div class=row><select id=shape aria-label=Forma><option value=box>Bloco</option><option value=cylinder>Cilindro</option><option value=sphere>Esfera</option></select><button class=blue id=add>+ Adicionar</button></div>
 <div id=edit></div>
 <h4>Aparência</h4><div class=row><input id=color type=color aria-label=Cor><select id=mat aria-label=Material><option>Acetinado</option><option>Metal</option><option>Fosco</option></select></div><label>Luz<input id=light type=range min=0 max=6 step=.1></label>
